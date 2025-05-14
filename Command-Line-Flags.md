@@ -1,0 +1,63 @@
+```none
+$ qris -help
+Usage of qris:
+  -b string
+    	Path to a directory containing files to be parsed, absolute or relative.
+  -config string
+    	p, path: Show path to configuration file.
+    	r, rm, remove: Remove configuration file.
+  -d string
+    	Set the current working directory.
+  -enc string
+    	Output encoding.
+    	One of 'ascii', 'ansi', 'utf8', or 'utf16' (default "ansi")
+  -f string
+    	Path to a file to be parsed, absolute or relative.
+  -lend string
+    	Line ending for output.
+    	One of 'lf', 'crlf', or 'platform'. (default "platform")
+  -nods
+    	Omit AD datestamp field.
+  -vol
+    	Include VL volume field.
+```
+
+Qris always displays its version number and the current working directory when the `qris` command is invoked. If no working directory has been explicitly specified, and if there is no working directory saved in the user's configuration file, Qris uses the current working directory assigned to the user's terminal window.
+
+# Qris Flags
+
+## `-h`, `-help`
+
+Show the above help message.
+
+## `-b <directory-path>`
+
+The `-b` flag instructs Qris to process all files in the specified directory. This path may be absolute or relative to the current working directory.
+
+## `-config <command>`
+
+The `-config` flag takes one of `p`, `path`, `r`, `rm`, or `remove` as a command. If `p` or `path` is given the path to the user's configuration file is shown. If `r`, `rm`, or `remove` is given the configuration file is removed.
+
+## `-d <directory-path>`
+
+The `-d` flag sets the current working directory to a fixed directory. This flag must be provided a path to a directory; this path may be absolute or relative with respect to the current working directory. Once this flag is used to set a working directory, all relative paths used by Qris will be relative to this directory. Absolute paths remain absolute. The fixed working directory is saved in the `~/qris/qris.conf` configuration file (where `~` is the user's home directory).
+
+## `-enc <encoding>`
+
+The `-enc` flag specifies the encoding of output files. The argument to encoding may be one of `ascii`, `ansi`, `utf8`, or `utf16`. The default is `ansi` which is an extended ASCII recognized by older versions of EndNote which may not support Unicode.
+
+## `-f <file-path>`
+
+The `-f` flag specifies a path to a single `.docx` or `.txt` file to be processed. The path may be absolute or relative to the current working directory.
+
+## `-lend <line-ending-style>`
+
+The `-lend` flag specifies the line-ending style to be used in output files. The line-ending style argument may be one of `lf`, `crlf`, or `platform`. `lf` specifies the use of standard Unix LF endings. `crlf` specifies the use of standard Windows CRLF endings. `platform` specifies the use of the line-ending style of the current platform. The default is `platform`.
+
+## `-nods`
+
+The `-nods` flag instructs Qris to omit the datestamp field AD in output files. This field is included in output files by default.
+
+## `-vol`
+
+The `-vol` flag instructs Qris to include the volume field VL in output files. This field is not included in output files by default.

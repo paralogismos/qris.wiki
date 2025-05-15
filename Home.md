@@ -14,10 +14,10 @@ A Windows executable is included in [Releases](https://github.com/paralogismos/q
 From the command line, navigate to a folder containing a `.docx` or `.txt` file to be processed. Then run Qris:
 
 ```none
-$ qris -f myfile.docx
+$ qris -f myFile.docx
 ```
 
-Qris will create two new files: `myfile_DISCARD.txt` and `myfile_PARSED.ris`. The `_PARSED.ris` file is intended for importing into EndNote, and the `_DISCARD.txt` file should contain any malformed or extraneous lines from the input file `myfile.docx` which were not written to the output file.
+Qris will create two new files: `myFile_DISCARD.txt` and `myFile_PARSED.ris`. The `_PARSED.ris` file is intended for importing into EndNote, and the `_DISCARD.txt` file should contain any malformed or extraneous lines from the input file `myFile.docx` which were not written to the output file.
 
 ## Processing Multiple Files
 

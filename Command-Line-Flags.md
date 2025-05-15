@@ -34,6 +34,22 @@ Show the above help message.
 
 The `-b` flag instructs Qris to process all files in the specified directory. This path may be absolute or relative to the current working directory.
 
+The `-b` flag can also accept a `.` argument. This tells Qris to process all files in the current working directory.
+
+### Examples
+
+This will process all files in the directory `myBatchDirectory` under the current working directory:
+
+```none
+$ qris -b myBatchDirectory
+```
+
+This will process all files in the current working directory:
+
+```none
+$ qris -b .
+```
+  
 ## `-config <command>`
 
 The `-config` flag takes one of `p`, `path`, `r`, `rm`, or `remove` as a command. If `p` or `path` is given the path to the user's configuration file is shown. If `r`, `rm`, or `remove` is given the configuration file is removed.
@@ -49,6 +65,26 @@ The `-enc` flag specifies the encoding of output files. The argument to encoding
 ## `-f <file-path>`
 
 The `-f` flag specifies a path to a single `.docx` or `.txt` file to be processed. The path may be absolute or relative to the current working directory.
+
+### Examples
+
+This will process `myFile.docx` in the current working directory:
+
+```none
+$ qris -f myFile.docx
+```
+
+This will process `myFile.docx` in the directory specified by the absolute path `/pathToWorkDir/`:
+
+```none
+$ qris -f /pathToWorkDir/myFile.docx
+```
+
+This will process `myFile.docx` in the directory specified by the absolute path `c:\pathToWorkDir\`:
+
+```none
+> qris -f c:\pathToWorkDir\myFile.docx
+```
 
 ## `-lend <line-ending-style>`
 

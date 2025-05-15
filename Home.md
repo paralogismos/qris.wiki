@@ -7,6 +7,8 @@ Qris is a command line program for processing files written in a specific format
 
 A Windows executable is included in [Releases](https://github.com/paralogismos/qris/releases) for convenience. Check the [Latest Release](https://github.com/paralogismos/qris/releases/latest).
 
+For detailed information about installation see the [Installation](https://github.com/paralogismos/qris/wiki/Installation) wiki page.
+
 # Qris Basic Usage
 
 See the [Qris Command Line Flags](https://github.com/paralogismos/qris/wiki/Qris-Command-Line-Flags) wiki page for a more complete description of command line functionality.

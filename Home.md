@@ -1,7 +1,7 @@
 
 # Qris Description
 
-Qris is a command line program for processing files written in a specific format to create `.ris` files suitable for import into EndNote. Input files may be in the form of either `.docx` files or `.txt` files. These files should contain citation sources and quotes written in the format described on the Input Format wiki page.
+Qris is a command line program for processing files written in a specific format to create `.ris` files suitable for import into EndNote. Input files may be in the form of either `.docx` files or `.txt` files. These files should contain citation sources and quotes written in the format described on the [Qris Input and Output Format](https://github.com/paralogismos/qris/wiki/Qris-Input-and-Output-Formats) wiki page.
 
 # Qris Releases
 

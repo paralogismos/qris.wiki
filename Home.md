@@ -9,7 +9,7 @@ A Windows executable is included in [Releases](https://github.com/paralogismos/q
 
 # Qris Basic Usage
 
-See the [Command Line Flags](https://github.com/paralogismos/qris/wiki/Command-Line-Flags) wiki page for a more complete description of command line functionality.
+See the [Qris Command Line Flags](https://github.com/paralogismos/qris/wiki/Qris-Command-Line-Flags) wiki page for a more complete description of command line functionality.
 
 ## Processing a Single File
 

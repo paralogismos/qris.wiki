@@ -9,6 +9,8 @@ A Windows executable is included in [Releases](https://github.com/paralogismos/q
 
 # Qris Basic Usage
 
+See the [Command Line Flags](https://github.com/paralogismos/qris/wiki/Command-Line-Flags) wiki page for a more complete description of command line functionality.
+
 ## Processing a Single File
 
 From the command line, navigate to a folder containing a `.docx` or `.txt` file to be processed. Then run Qris:

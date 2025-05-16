@@ -24,7 +24,7 @@ Any line beginning with the markup token `<$>` is a **Citation Line**. The first
 
 The entire content of the **Citation Line** is written to the `AB` field of the associated quote records in the output file.
 
-A **Citation Line** must begin with an author name or names. The first name should be formatted as **_LastName, FirstName_**, and may be followed by initials or honorifics. Other names may follow in any format. This entire name is captured as the **Citation Author** and written to the `A1` field of the associated quote records in the output file unless a subsequent quote uses a **Quote Author Line** tag.
+A **Citation Line** must begin with an author name or names. The first name should be formatted as **_LastName, FirstName_** and may be followed by initials or honorifics. Other names may follow in any format. This entire name field is captured as the **Citation Author** and is written to the `A1` field of the associated quote records which do not provide a **Quote Author Line** tag.
 
 The name field is terminated by a `"` or `{` character. This character indicates the beginning of an article or book title. It is expected that the title information will be followed by publisher information ending in a year of publication. Only the year of publication is parsed from this content.
 

@@ -26,7 +26,9 @@ The entire content of the **Citation Line** is written to the `AB` field of the 
 
 A **Citation Line** must begin with an author name or names. The first name should be formatted as **_LastName, FirstName_**, and may be followed by initials or honorifics. Other names may follow in any format. This entire name is captured as the **Citation Author** and written to the `A1` field of the associated quote records in the output file unless a subsequent quote uses a **Quote Author Line** tag.
 
-The name field is terminated by a `"` or `{` character. This character indicates the beginning of an article or book title. It is expected that the title information will be followed by publisher information ending in a year of publication. Only the year of publication is parsed from this content. A year must be written as a group of four digits, optionally followed by any number of letters. The publication year is written to the `Y1` field of the quote record in the output file. If multiple years occur in the **Citation Line** only the last year is used.
+The name field is terminated by a `"` or `{` character. This character indicates the beginning of an article or book title. It is expected that the title information will be followed by publisher information ending in a year of publication. Only the year of publication is parsed from this content.
+
+Qris interprets the last four-digit number (optionally followed by one letter) on the **Citation Line** as the publication year. Other information may follow the publication year on the **Citation Line**; it will not be parsed, but it will be captured in the `AB` field of the associated quote records. The publication year is written to the `Y1` field of the quote record in the output file.
 
 ## Citation Note Format
 

@@ -8,17 +8,17 @@ Usage of qris:
     	r, rm, remove: Remove configuration file.
   -d string
     	Set the current working directory.
+  -datestamp
+    	Include AD datestamp field. (default true)
   -enc string
     	Output encoding.
     	One of 'ascii', 'ansi', 'utf8', or 'utf16' (default "ansi")
   -f string
     	Path to a file to be parsed, absolute or relative.
-  -lend string
+  -linend string
     	Line ending for output.
     	One of 'lf', 'crlf', or 'platform'. (default "platform")
-  -nods
-    	Omit AD datestamp field.
-  -vol
+  -volume
     	Include VL volume field.
 ```
 
@@ -58,6 +58,10 @@ The `-config` flag takes one of `p`, `path`, `r`, `rm`, or `remove` as a command
 
 The `-d` flag sets the current working directory to a fixed directory. This flag must be provided a path to a directory; this path may be absolute or relative with respect to the current working directory. Once this flag is used to set a working directory, all relative paths used by Qris will be relative to this directory. Absolute paths remain absolute. The fixed working directory is saved in the `~/qris/qris.conf` configuration file (where `~` is the user's home directory).
 
+## `-datestamp`
+
+The `-datestamp` flag enables/disables the datestamp field AD in output files. This field is enabled by default. use `-datestamp=false` to disable.
+
 ## `-enc <encoding>`
 
 The `-enc` flag specifies the encoding of output files. The argument to encoding may be one of `ascii`, `ansi`, `utf8`, or `utf16`. The default is `ansi` which is an extended ASCII recognized by older versions of EndNote which may not support Unicode.
@@ -86,14 +90,10 @@ This will process `myFile.docx` in the directory specified by the absolute path 
 > qris -f c:\pathToWorkDir\myFile.docx
 ```
 
-## `-lend <line-ending-style>`
+## `-linend <line-ending-style>`
 
-The `-lend` flag specifies the line-ending style to be used in output files. The line-ending style argument may be one of `lf`, `crlf`, or `platform`. `lf` specifies the use of standard Unix LF endings. `crlf` specifies the use of standard Windows CRLF endings. `platform` specifies the use of the line-ending style of the current platform. The default is `platform`.
+The `-linend` flag specifies the line-ending style to be used in output files. The line-ending style argument may be one of `lf`, `crlf`, or `platform`. `lf` specifies the use of standard Unix LF endings. `crlf` specifies the use of standard Windows CRLF endings. `platform` specifies the use of the line-ending style of the current platform. The default is `platform`.
 
-## `-nods`
+## `-volume`
 
-The `-nods` flag instructs Qris to omit the datestamp field AD in output files. This field is included in output files by default.
-
-## `-vol`
-
-The `-vol` flag instructs Qris to include the volume field VL in output files. This field is not included in output files by default.
+The `-volume` flag enables/disables the volume field VL in output files. This field is disabled by default. Use `-volume` or `-volume=true` to enable.

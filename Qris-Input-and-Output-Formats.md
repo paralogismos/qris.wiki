@@ -1,8 +1,8 @@
 # Input File Format
 
-The first line of an input file is expected to be a **File Title Line**. This single line is ignored by Qris; the intent is for this line to be used for labeling the contents of input files at the top level.
+The first line of an input file is always ignored. This first line can be thought of as a file title line to be used for labeling the contents of input files at the top level. Use comment lines for other content that should be ignored by Qris.
 
-The first non-blank line following the **File Title Line** begins a new [**Citation Line**](https://github.com/paralogismos/qris/wiki/Qris-Input-and-Output-Formats/_edit#citation-format). The **Citation Line** is the source for any number of quotes which follow until the end of the file is reached or a new **Citation Line** is introduced.
+The first non-blank, non-comment line which follows the first line begins a new [**Citation Line**](https://github.com/paralogismos/qris/wiki/Qris-Input-and-Output-Formats/_edit#citation-format). The **Citation Line** is the source for any number of quotes which follow until the end of the file is reached or a new **Citation Line** is introduced.
 
 Leading and trailing white space is trimmed from input lines and from text elements extracted from input lines.
 
@@ -18,9 +18,13 @@ Every output file begins with a few fields containing some metadata:
 
 Most markup tokens occur at the beginning of a line. These tokens may be preceded by any amount of white space. A few markup tokens occur at the end of a line; these may also be preceded by any amount of white space.
 
+# Comment Lines
+
+Any line beginning with the markup token `#` is a comment line. Comment lines are completely ignored by Qris. They may occur anywhere in a file, including inside of multi-line quotes. Note that the first line of a file is always effectively a comment line since it is always ignored.
+
 # Citation Format
 
-Any line beginning with the markup token `<$>` is a **Citation Line**. The first non-blank line following the **File Title Line** is a **Citation Line**; this line may optionally begin with `<$>`. A **Citation Line** specifies a source. Any quotes which follow the **Citation Line** will be written to individual quote records in the output file using this source until the end of the file is reached or a new **Citation Line** introduces a new source. 
+Any line beginning with the markup token `<$>` is a **Citation Line**. The first non-blank, non-comment line which follows the first line of a file is a **Citation Line**; this line may optionally begin with `<$>`. A **Citation Line** specifies a source. Any quotes which follow the **Citation Line** will be written to individual quote records in the output file using this source until the end of the file is reached or a new **Citation Line** introduces a new source. 
 
 The entire content of the **Citation Line** is written to the `AB` field of the associated quote records in the output file.
 

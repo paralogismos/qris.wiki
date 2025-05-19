@@ -10,10 +10,12 @@ No Linux binaries are currently available, but this may change in the future.
 
 # Installation from Source
 
-Download the source code from [Latest Release](https://github.com/paralogismos/qris/releases/latest) and unpack it in a build directory, or
-clone the [qris repository](https://github.com/paralogismos/qris) in a build directory with `git clone https://github.com/paralogismos/qris.git`. The repository code may be slightly ahead of the latest release code.
+> [!NOTE]
+> You will need to have [Go](https://go.dev/dl/) installed on your system before attempting to build Qris from source. Prefer Go 1.24 or later, but Go 1.22 or later will probably work.
 
 ## Using the Makefile
+Download the source code from [Latest Release](https://github.com/paralogismos/qris/releases/latest) and unpack it in a build directory, or
+clone the [qris repository](https://github.com/paralogismos/qris) in a build directory with `git clone https://github.com/paralogismos/qris.git`. The repository code may be slightly ahead of the latest release code.
 
 The Makefile should work on any Linux system, or on any Windows system with `make` installed. This has been verified for Linux (Debian 12) and Windows 10 for both PowerShell and the Windows Command Prompt (`cmd.exe`). There is currently no `.bat` file for installation on Windows, but this may change in the future. Windows users can always use the `go` tool as described below if necessary.
 

@@ -20,7 +20,7 @@ Most markup tokens occur at the beginning of a line. These tokens may be precede
 
 # Comment Lines
 
-Any line beginning with the markup token `#` is a comment line. Comment lines are completely ignored by Qris. They may occur anywhere in a file, including inside of multi-line quotes. Note that the first line of a file is always effectively a comment line since it is always ignored.
+Any line beginning with the markup token `##` is a comment line. Comment lines are completely ignored by Qris. They may occur anywhere in a file, including inside of multi-line quotes. Note that the first line of a file is always effectively a comment line since it is always ignored.
 
 # Citation Format
 

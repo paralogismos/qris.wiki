@@ -66,7 +66,7 @@ The `-datestamp` flag enables/disables the datestamp field AD in output files. T
 
 ## `-enc <encoding>`
 
-The `-enc` flag specifies the encoding of output files. The argument to encoding may be one of `ascii`, `ansi`, `utf8`, or `utf16`. The default is `ansi` which is an extended ASCII recognized by older versions of EndNote which may not support Unicode.
+The `-enc` flag specifies the encoding of output files. The argument to encoding may be one of `ascii`, `ansi`, `utf8`, or `utf16`. The default is `ansi` which is an extended ASCII recognized by older versions of EndNote that may not support Unicode.
 
 ## `-f <file-path>`
 

@@ -32,9 +32,11 @@ Show the above help message.
 
 ## `-b <directory-path>`
 
-The `-b` flag instructs Qris to process all files in the specified directory. This path may be absolute or relative to the current working directory.
+The `-b` flag instructs Qris to process all valid input files in the specified directory. This path may be absolute or relative to the current working directory.
 
-The `-b` flag can also accept a `.` argument. This tells Qris to process all files in the current working directory.
+Note that Qris will only process files which have either `.txt` or `.docx` extensions. Qris will also ignore any discard files that may have been created during previous processing.
+
+The `-b` flag can also accept a `.` argument. This tells Qris to process all valid input files in the current working directory.
 
 ### Examples
 
@@ -69,6 +71,8 @@ The `-enc` flag specifies the encoding of output files. The argument to encoding
 ## `-f <file-path>`
 
 The `-f` flag specifies a path to a single `.docx` or `.txt` file to be processed. The path may be absolute or relative to the current working directory.
+
+Note that Qris will only process a file if it has either a `.txt` or a `.docx` extension in the file name. Qris ignores any file which is suffixed with `_DISCARD.txt`.
 
 ### Examples
 

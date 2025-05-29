@@ -22,6 +22,10 @@ Most markup tokens occur at the beginning of a line. These tokens may be precede
 
 Any line beginning with the markup token `##` is a comment line. Comment lines are completely ignored by Qris. They may occur anywhere in a file, including inside of multi-line quotes. Note that the first line of a file is always effectively a comment line since it is always ignored.
 
+# Discard Lines
+
+Any line beginning with the markup token `__` (two underscores) is a discard line. Discard lines are automatically sent to the discard file when Qris processes an input file. Discard lines may occur anywhere in a file, including inside of multi-line quotes.
+
 # Citation Format
 
 Any line beginning with the markup token `<$>` is a **Citation Line**. The first non-blank, non-comment line which follows the first line of a file is a **Citation Line**; this line may optionally begin with `<$>`. A **Citation Line** specifies a source. Any quotes which follow the **Citation Line** will be written to individual quote records in the output file using this source until the end of the file is reached or a new **Citation Line** introduces a new source. 

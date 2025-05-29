@@ -21,7 +21,7 @@ From the command line, navigate to a directory containing a `.docx` or `.txt` fi
 $ qris -f myFile.docx
 ```
 
-Qris will create a `myFile_PARSED.ris` file intended for importing into EndNote. A second file, `myFile_DISCARD.txt`, is also created if the `myFile.docx` input file contains any malformed or extraneous lines which Qris could not parse.
+Qris will create a `myFile_PARSED.ris` file intended for importing into EndNote. A second file, `myFile_DISCARD.txt`, is also created if the `myFile.docx` input file contains any malformed or extraneous lines which Qris could not parse, or if it contains any explicit [Discard Lines](https://github.com/paralogismos/qris/wiki/Qris-Input-and-Output-Formats#discard-lines).
 
 ## Processing Multiple Files
 

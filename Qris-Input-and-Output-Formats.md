@@ -98,7 +98,7 @@ Multiple **Supplementary Note Lines** may follow each quote. Each supplementary 
 
 A **Keyword Line** begins with one of the markup tokens `^s:` or `^S:`. A **Keyword Line** should contain one or more delimited keywords. The entire body of a **Keyword Line** is written to the `KW` field of the associated quote record in the output file.
 
-One **Keyword Line** may follow each quote.
+**Keyword Lines** may occur in two places. One **Keyword Line** may follow each **Citation Line**, and one **Keyword Line** may follow each quote. If a **Keyword Line** follows a source citation and occurs before any quotes, the specified keywords will be associated with each individual quote for that source. If a **Keyword Line** follows a quote the specified keywords will be associated with only that quote. When a source has associated keywords and an individual quote from that source has its own keywords, the source keywords and quote keywords are concatenated and written to the `KW` field of the quote record.
 
 ## URLs
 
